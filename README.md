@@ -57,6 +57,7 @@ It is built as a **Neural OS-style interface** where:
 
 ## 🔗 Links
 
+- 🌐 Portfolio → https://jnyananjan.tech
 - 💻 GitHub → https://github.com/Jnyananjan  
 - 🐦 X → https://x.com/jnyananjan01
 - 🚀 Startup → https://techypad.in  
